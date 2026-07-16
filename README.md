@@ -34,19 +34,6 @@ const soumyapriya = {
 
 <br>
 
-## 📊 GitHub stats
-
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=soumyapriyagoswami&show_icons=true&theme=dark&hide_border=true&bg_color=0F1419&title_color=FFB86B&icon_color=6BCB9E&text_color=E8E6DF&ring_color=FFB86B" alt="GitHub stats" height="165" />
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=soumyapriyagoswami&theme=dark&hide_border=true&background=0F1419&stroke=262F3B&ring=FFB86B&fire=FFB86B&currStreakLabel=E8E6DF" alt="GitHub streak" height="165" />
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=soumyapriyagoswami&layout=compact&theme=dark&hide_border=true&bg_color=0F1419&title_color=FFB86B&text_color=E8E6DF" alt="Top languages" height="165" />
-
-</div>
-
-<br>
-
 ## 🛠️ Selected builds
 
 <table>
@@ -80,6 +67,46 @@ const soumyapriya = {
 </tr>
 </table>
 
+<br>
+
+## 📊 GitHub stats
+
+<div align="center">
+
+<img src="https://github-readme-stats.vercel.app/api?username=soumyapriyagoswami&show_icons=true&theme=dark&hide_border=true&bg_color=0F1419&title_color=FFB86B&icon_color=6BCB9E&text_color=E8E6DF&ring_color=FFB86B&count_private=true" alt="GitHub stats" height="165" />
+<img src="https://streak-stats.demolab.com/?user=soumyapriyagoswami&theme=dark&hide_border=true&background=0F1419&stroke=262F3B&ring=FFB86B&fire=FFB86B&currStreakLabel=E8E6DF" alt="GitHub streak" height="165" />
+
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=soumyapriyagoswami&layout=compact&theme=dark&hide_border=true&bg_color=0F1419&title_color=FFB86B&text_color=E8E6DF&langs_count=8" alt="Top languages" height="165" />
+
+</div>
+
+<br>
+
+## 📚 Publications
+
+<div align="center">
+
+<a href="https://orcid.org/0009-0008-5993-5536" target="_blank">
+<img src="https://img.shields.io/badge/ORCID-0009--0008--5993--5536-A6CE39?style=for-the-badge&logo=orcid&logoColor=white" alt="ORCID" />
+</a>
+
+<br><br>
+
+<table>
+<tr>
+<td align="center" width="600">
+
+🎓 **Full record of publications, research, and academic activity**
+<br>
+is maintained live on my ORCID profile.
+<br><br>
+<a href="https://orcid.org/0009-0008-5993-5536"><strong>→ orcid.org/0009-0008-5993-5536</strong></a>
+
+</td>
+</tr>
+</table>
+
+</div>
 
 <br>
 
